@@ -1,12 +1,16 @@
-import { useState } from 'react'
-import Navbar from './components/Navbar'
+import { Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
 
-function App() {
-  const [count, setCount] = useState(0)
-
+const App =() => {
   return (
-    <Route path="/" element={<Home />} />
-  )
+    <>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+      </Routes>
+    </>
+  );
 }
 
-export default App
+export default App;
