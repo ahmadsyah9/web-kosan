@@ -1,10 +1,10 @@
 import React from "react";
 
 const navLinks = [
-  { label: "Profil Saya", href: "#" },
-  { label: "Kamar Saya", href: "#", active: true },
-  { label: "Tagihan", href: "#" },
-  { label: "Riwayat Pembayaran", href: "#" },
+  { label: "Profil Saya", href: "#profile" },
+  { label: "Kamar Saya", href: "kamae"},
+  { label: "Tagihan", href: "tagihan" },
+  { label: "Riwayat Pembayaran", href: "pembayaran" },
 ];
 
 export default function Navbar() {
